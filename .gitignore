@@ -1,0 +1,33 @@
+# Build outputs
+bin/*.exe
+bin/*.dll
+bin/*.pdb
+bin/*.ilk
+
+# Object files
+*.o
+*.obj
+
+# Debug files
+*.dSYM/
+*.pdb
+
+# Test outputs
+test/*.exe
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
